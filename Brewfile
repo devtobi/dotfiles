@@ -1,4 +1,5 @@
 tap "kaplanelad/tap", trusted: true
+tap "timescam/tap"
 # Search tool like grep, but optimized for programmers
 brew "ack"
 # Run your GitHub Actions locally
@@ -47,6 +48,8 @@ brew "ctx7"
 brew "curl"
 # Portable devkit for CI/CD pipelines
 brew "dagger"
+# Load/unload environment variables based on $PWD
+brew "direnv"
 # Tool for exploring each layer in a docker image
 brew "dive"
 # Like neofetch, but much faster because written mostly in C
@@ -133,8 +136,6 @@ brew "swiftlint"
 brew "switchaudio-osx"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
-# Programmatically correct mistyped console commands
-brew "thefuck"
 # Terminal multiplexer
 brew "tmux"
 # Upgrade all the things
@@ -161,6 +162,8 @@ brew "zizmor"
 brew "zoxide"
 # Intercept any risky patterns (default or defined by you) and prompt you a small challenge for double verification
 brew "kaplanelad/tap/shellfirm"
+# CLI tool to pay respects
+brew "timescam/tap/pay-respects", trusted: true
 # Stand alone ad blocker
 cask "adguard"
 # Image editing and design software
@@ -207,6 +210,7 @@ cask "farrago"
 cask "firefox@developer-edition"
 # Focusrite interface controller for devices of the 4th generation and newer
 cask "focusrite-control-2"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -294,6 +298,8 @@ cask "typeface"
 cask "ungoogled-chromium"
 # Utility that shows the latest app updates
 cask "updatest"
+# Virtual machines UI using QEMU
+cask "utm"
 # Voice to text app
 cask "voiceink"
 # Real-time voice changer and soundboard
@@ -334,7 +340,6 @@ mas "SnippetsLab", id: 1006087419
 mas "Stecker", id: 6447288587
 mas "Steuerbot", id: 1352913300
 mas "Streaks", id: 963034692
-mas "Structured", id: 1499198946
 mas "Things", id: 904280696
 mas "UnTrap", id: 1637438059
 mas "VPN Unlimited®", id: 694633015

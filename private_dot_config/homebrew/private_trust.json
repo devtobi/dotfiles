@@ -1,5 +1,8 @@
 {
   "trustedtaps": [
     "kaplanelad/tap"
+  ],
+  "trustedformulae": [
+    "timescam/tap/pay-respects"
   ]
 }

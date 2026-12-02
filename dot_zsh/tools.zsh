@@ -1,5 +1,5 @@
 # Misc CLI tools
-eval $(thefuck --alias)
+eval "$(pay-respects zsh --alias)"
 eval "$(zoxide init zsh)"
 eval "$(shellfirm init zsh)"
 

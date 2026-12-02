@@ -1,0 +1,24 @@
+# See https://github.com/iffse/pay-respects/blob/main/config.md
+merge_commands = [
+    ["cat", "bat"],
+    ["top", "btop"],
+	["ls", "lsd"],
+	["cd", "z"],
+	["sed", "sd"],
+	["ps", "procs"],
+	["man", "batman"],
+	["diff", "batdiff"],
+	["find", "fd"]
+]
+blocking_commands = ["vim", "nano"]
+
+[ui]
+prelude = false
+hint = false
+prompt_edit = false
+
+[package_manager]
+package_manager = "brew"
+
+[module.request-ai]
+enabled = false

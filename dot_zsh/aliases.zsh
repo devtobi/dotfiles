@@ -1,15 +1,16 @@
 # Tool aliases
+alias fuck="f"
 alias c="clear"
 alias q="exit"
 alias cat="bat"
 alias top="btop"
 alias ls="lsd"
 alias cd="z"
-# alias sed="sd"
+alias sed="sd"
 alias ps="procs"
 alias man="batman"
 alias diff="batdiff"
-# alias find="fd"
+alias find="fd"
 alias ollama-start="brew services start ollama"
 alias ollama-stop="brew services stop ollama"
 
