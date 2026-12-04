@@ -1,6 +1,8 @@
 export XDG_CONFIG_HOME=$HOME/.config
 export PNPM_HOME=$HOME/.pnpm
 export COREPACK_ENABLE_AUTO_PIN=0 # disable auto pin to not set packageManager field in package.json files
+export COREPACK_ENABLE_DOWNLOAD_PROMPT=0 # disable prompt for packageManager downloads through npm
+export COREPACK_ENABLE_NETWORK=0 # disable network access for corepack to block packageManager downloads through npm
 export NI_CONFIG_FILE=$XDG_CONFIG_HOME/ni/nirc
 export DISABLE_TELEMETRY=1
 export OPENCODE_ENABLE_EXA=1
