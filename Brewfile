@@ -144,6 +144,8 @@ brew "topgrade"
 brew "tree"
 # Vulnerability scanner for container images, file systems, and Git repos
 brew "trivy"
+# Code review TUI with vim keybindings
+brew "tuicr"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
 # Internet file retriever
@@ -278,6 +280,8 @@ cask "pycharm"
 cask "raspberry-pi-imager"
 # Free Dj app to prepare and manage your music files
 cask "rekordbox"
+# Modified browser that helps in responsive web development
+cask "responsively"
 # Real-time Noise Suppression Plugin
 cask "rnnoise"
 # Tool that provides consistent, highly configurable symbols for apps
