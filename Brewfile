@@ -76,8 +76,6 @@ brew "grafana"
 brew "hadolint"
 # Kubernetes package manager
 brew "helm"
-# Review-first terminal diff viewer for agent-authored changesets
-brew "hunk"
 # Little helper to run CNCF's k3s in Docker
 brew "k3d"
 # Kubernetes CLI To Manage Your Clusters In Style!
@@ -304,8 +302,6 @@ cask "ungoogled-chromium"
 cask "updatest"
 # Virtual machines UI using QEMU
 cask "utm"
-# Voice to text app
-cask "voiceink"
 # Real-time voice changer and soundboard
 cask "voicemod"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer

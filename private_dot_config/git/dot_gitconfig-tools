@@ -11,4 +11,4 @@
 [merge]
 	conflictStyle = zdiff3
 [core]
-	pager = hunk pager
+	pager = tuicr --stdin
