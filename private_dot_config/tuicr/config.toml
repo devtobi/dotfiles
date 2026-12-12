@@ -22,6 +22,7 @@ mouse_scroll_lines = 3
 leader = ","
 comment_vim = false
 q_quits = true
+advance_on_reviewed = true
 copy_on_quit = "always"
 comment_tab_width = 4
 wrap = false
