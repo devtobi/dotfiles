@@ -1,0 +1,51 @@
+{
+  "$schema": "https://github.com/gitify-app/gitify/releases/download/v8.4.0/config.schema.json",
+  "settings": {
+    "automaticUpdates": "disabled",
+    "delayNotificationState": false,
+    "designLanguage": "glass",
+    "detailedNotifications": true,
+    "fetchAllNotifications": true,
+    "fetchInterval": 300000,
+    "fetchReadNotifications": false,
+    "groupBy": "REPOSITORY",
+    "increaseContrast": false,
+    "keepWindowOnBlur": false,
+    "keyboardShortcut": false,
+    "language": "en",
+    "markAsDoneOnOpen": false,
+    "markAsDoneOnUnsubscribe": false,
+    "notificationVolume": 20,
+    "openLinks": "FOREGROUND",
+    "participating": true,
+    "playSound": true,
+    "showAccountHeader": false,
+    "showNotifications": true,
+    "showNotificationsCountInTray": true,
+    "showNumber": true,
+    "showPills": true,
+    "showStatusIconColors": true,
+    "showUpdateNotifications": false,
+    "stickyRepositoryHeaders": true,
+    "theme": "SYSTEM",
+    "trayIconAppearance": "auto",
+    "useUnreadActiveIcon": true,
+    "wrapNotificationTitle": false,
+    "zoomPercentage": 100
+  },
+  "filters": {
+    "excludeSearchTokens": [
+      "org:it-at-m"
+    ],
+    "includeSearchTokens": [],
+    "issueStatuses": [],
+    "reasons": [],
+    "reviewRequestTypes": [],
+    "states": [],
+    "subjectTypes": [],
+    "userTypes": [
+      "Organization",
+      "User"
+    ]
+  }
+}
