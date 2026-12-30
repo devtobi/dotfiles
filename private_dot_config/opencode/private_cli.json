@@ -17,7 +17,8 @@
   "prompt": {
     "editor": true,
     "paste": "full",
-    "image_preview": true
+    "image_preview": true,
+    "hints": true
   },
   "session": {
     "sidebar": "auto",
@@ -29,7 +30,8 @@
     "tps": true,
     "markdown": "rendered",
     "new_location": "launch",
-    "permissions": "prompt"
+    "permissions": "prompt",
+    "verbosity": "low"
   },
   "tabs": {
     "mode": "auto",
@@ -39,10 +41,11 @@
   },
   "diffs": {
     "source": "branch",
-    "wrap": "word",
+    "wrap": "none",
     "tree": true,
     "single": true,
-    "view": "auto"
+    "view": "auto",
+    "fullscreen": true
   },
   "attention": {
     "notifications": true,
