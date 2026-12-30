@@ -3,6 +3,7 @@
     "kaplanelad/tap"
   ],
   "trustedformulae": [
+    "anomalyco/tap/opencode-v2",
     "timescam/tap/pay-respects"
   ]
 }

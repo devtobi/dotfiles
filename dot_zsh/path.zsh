@@ -9,5 +9,11 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 
+# Go binaries
+export PATH=$HOME/go/bin:$PATH
+
 # Own scripts
 export PATH=/$HOME/.scripts:$PATH
+
+# SnippetsLab
+export PATH="/Applications/SnippetsLab.app/Contents/Helpers:$PATH"

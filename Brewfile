@@ -1,3 +1,4 @@
+tap "anomalyco/tap"
 tap "kaplanelad/tap", trusted: true
 tap "timescam/tap"
 # Search tool like grep, but optimized for programmers
@@ -70,6 +71,8 @@ brew "git-extras"
 brew "git-lfs"
 # Audit git repos for secrets
 brew "gitleaks"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
 # Gorgeous metric visualizations and dashboards for timeseries databases
 brew "grafana"
 # Smarter Dockerfile linter to validate best practices
@@ -106,16 +109,14 @@ brew "navi"
 brew "neovim"
 # Manage multiple Node.js versions
 brew "nvm"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
-# AI coding agent, built for the terminal
-brew "opencode"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
 # Modern replacement for ps written in Rust
 brew "procs"
 # Service monitoring system and time series database
 brew "prometheus"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
 # Extremely fast tool to remove dupes and other lint from your filesystem
 brew "rmlint"
 # Intuitive find & replace CLI
@@ -160,6 +161,8 @@ brew "yq"
 brew "zizmor"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
+# OpenCode V2 - the AI coding agent for the terminal
+brew "anomalyco/tap/opencode-v2", trusted: true
 # Intercept any risky patterns (default or defined by you) and prompt you a small challenge for double verification
 brew "kaplanelad/tap/shellfirm"
 # CLI tool to pay respects
@@ -168,6 +171,8 @@ brew "timescam/tap/pay-respects", trusted: true
 cask "adguard"
 # Image editing and design software
 cask "affinity"
+# Android SDK component
+cask "android-platform-tools"
 # On-device voice dictation
 cask "anomaly-hex"
 # Official eID-Client of the Federal Government of Germany
@@ -345,6 +350,7 @@ mas "VPN Unlimited®", id: 694633015
 mas "WalkingMate", id: 6754256683
 mas "WaterMinder", id: 1415257369
 mas "Xcode", id: 497799835
+go "github.com/bootdotdev/bootdev"
 npm "@antfu/ni"
 npm "bun"
 npm "corepack"
