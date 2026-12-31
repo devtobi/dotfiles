@@ -1,1 +1,4 @@
 export ZDOTDIR=$HOME/.zsh
+
+# Chain to the ZDOTDIR version so both startup paths load the same variables
+source $ZDOTDIR/.zshenv

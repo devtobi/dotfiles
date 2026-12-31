@@ -1,0 +1,3 @@
+# Needed by both interactive and non-interactive shells
+source $ZDOTDIR/env.zsh
+source $ZDOTDIR/path.zsh

@@ -1,5 +1,5 @@
 # Homebrew package manager
-export PATH=$(brew --prefix)/bin:$PATH
+export PATH=$(/opt/homebrew/bin/brew --prefix)/bin:$PATH
 
 # Development
 export PATH="$PATH:$HOME/.local/bin"
@@ -13,7 +13,7 @@ esac
 export PATH=$HOME/go/bin:$PATH
 
 # Own scripts
-export PATH=/$HOME/.scripts:$PATH
+export PATH=$HOME/.scripts:$PATH
 
 # SnippetsLab
 export PATH="/Applications/SnippetsLab.app/Contents/Helpers:$PATH"
